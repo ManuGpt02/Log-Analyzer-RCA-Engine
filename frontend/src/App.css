@@ -1,0 +1,130 @@
+.App {
+  min-height: 100vh;
+  background: #050505;
+  position: relative;
+}
+
+.grid-border {
+  border-right: 1px solid #222222;
+  border-bottom: 1px solid #222222;
+}
+
+.terminal-card {
+  background: #0A0A0A;
+  border: 1px solid #222222;
+  transition: border-color 0.3s ease;
+}
+
+.terminal-card:hover {
+  border-color: #00FF94;
+}
+
+.severity-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border: 1px solid;
+  display: inline-block;
+}
+
+.severity-ERROR {
+  border-color: #FF2A2A;
+  color: #FF2A2A;
+}
+
+.severity-WARN {
+  border-color: #FFD600;
+  color: #FFD600;
+}
+
+.severity-INFO {
+  border-color: #00F0FF;
+  color: #00F0FF;
+}
+
+.log-line {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.875rem;
+  padding: 8px 12px;
+  border-bottom: 1px solid #121212;
+  transition: background-color 0.2s ease;
+}
+
+.log-line:hover {
+  background-color: #0F0F0F;
+}
+
+.btn-terminal {
+  background: transparent;
+  border: 1px solid #00FF94;
+  color: #00FF94;
+  padding: 8px 24px;
+  font-family: 'JetBrains Mono', monospace;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-terminal:hover {
+  background: #00FF94;
+  color: #000000;
+  box-shadow: 0 0 16px rgba(0, 255, 148, 0.6);
+}
+
+.btn-terminal-primary {
+  background: #00FF94;
+  color: #000000;
+  border: 1px solid #00FF94;
+}
+
+.btn-terminal-primary:hover {
+  background: transparent;
+  color: #00FF94;
+}
+
+.upload-zone {
+  border: 2px dashed #222222;
+  background: #0A0A0A;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.upload-zone:hover,
+.upload-zone.drag-over {
+  border-color: #00FF94;
+  background: rgba(0, 255, 148, 0.05);
+}
+
+.stat-card {
+  background: #0A0A0A;
+  border: 1px solid #222222;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+}
+
+.stat-card.stat-error::before {
+  background: #FF2A2A;
+}
+
+.stat-card.stat-warn::before {
+  background: #FFD600;
+}
+
+.stat-card.stat-info::before {
+  background: #00F0FF;
+}
+
+.stat-card.stat-total::before {
+  background: #00FF94;
+}

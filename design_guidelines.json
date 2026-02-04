@@ -1,0 +1,145 @@
+{
+  "identity": {
+    "name": "E1",
+    "archetype": "The Anti-AI Designer",
+    "mission": "Create a 'Retro-Futurist' developer tool that feels like a high-end terminal from 2077. Precision, density, and 'hacker-chic' aesthetics.",
+    "principles": [
+      "Fusion: Terminal aesthetics x Modern SaaS usability",
+      "Emotion: Feel like a 'Mission Control' operator",
+      "Content: Data is the art. Text is the visual.",
+      "Contrast: High contrast neon against deep obsidian backgrounds"
+    ]
+  },
+  "theme": {
+    "mode": "dark",
+    "style_name": "Retro-Futurism / Terminal Pro",
+    "emotional_tone": "Serious, Precise, Technical, 'Hacker-Chic'",
+    "visual_mood": "Deep dark backgrounds, neon accents, monospaced typography, grid lines, subtle scanline textures."
+  },
+  "typography": {
+    "primary_font": "Chivo",
+    "secondary_font": "JetBrains Mono",
+    "usage": {
+      "headings": "Chivo (Weights: 700/900) - Industrial and legible.",
+      "body": "JetBrains Mono (Weights: 400) - For all logs, data, and UI text.",
+      "code": "JetBrains Mono (Weights: 400/500) - For log content and snippets."
+    },
+    "scale": {
+      "h1": "text-4xl md:text-6xl font-black tracking-tighter uppercase",
+      "h2": "text-2xl md:text-3xl font-bold tracking-tight",
+      "body": "text-sm md:text-base leading-relaxed tracking-wide",
+      "mono_small": "text-xs tracking-wider opacity-80"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": "#050505",
+      "surface": "#0A0A0A",
+      "surface_highlight": "#121212",
+      "border": "#222222",
+      "primary": "#00FF94",
+      "primary_dim": "rgba(0, 255, 148, 0.1)",
+      "secondary": "#00F0FF",
+      "accent": "#FFD600",
+      "error": "#FF2A2A",
+      "text_main": "#E0E0E0",
+      "text_muted": "#888888"
+    },
+    "tailwind_config": {
+      "colors": {
+        "obsidian": "#050505",
+        "charcoal": "#0A0A0A",
+        "neon-green": "#00FF94",
+        "neon-blue": "#00F0FF",
+        "signal-red": "#FF2A2A",
+        "cyber-yellow": "#FFD600"
+      }
+    },
+    "gradients": {
+      "glow_green": "radial-gradient(circle at center, rgba(0, 255, 148, 0.15) 0%, transparent 70%)",
+      "scanline": "repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0, 255, 148, 0.02) 3px)"
+    }
+  },
+  "layout": {
+    "grid_system": "Bento Grid Mode B (High Density)",
+    "spacing": "Tailwind Scale (p-4, p-6, p-8)",
+    "container_style": "Sharp edges (rounded-none or rounded-sm). Visible grid borders.",
+    "strategies": [
+      "The 'Technical' Look: Expose the skeleton. Use border-r and border-b on grid items to create a visible grid.",
+      "High Density: Minimize whitespace in data views. Use compact rows for logs.",
+      "Asymmetry: Use a wide 'Main Terminal' area (col-span-3) and a narrow 'Status Panel' (col-span-1)."
+    ]
+  },
+  "components": {
+    "library": "shadcn/ui",
+    "customization_rules": [
+      "Radius: rounded-none or rounded-sm (max 2px).",
+      "Borders: 1px solid border-border. Active elements get border-neon-green.",
+      "Shadows: None by default. Hover states get 'glow' (drop-shadow-[0_0_8px_rgba(0,255,148,0.4)]).",
+      "Inputs: Dark background (#000), sharp borders, monospace text.",
+      "Buttons: Rectangular, uppercase text, hover:bg-neon-green hover:text-black transition-colors."
+    ],
+    "specific_components": {
+      "Card": "Flat, dark background (#0A0A0A), 1px border (#222). Header has a bottom border.",
+      "Button": "Variant 'outline' is default. Variant 'default' is Neon Green with Black text.",
+      "Badge": "Outline style only. Monospace text. 'ERROR' = Red border/text, 'INFO' = Blue border/text.",
+      "Toast": "Use Sonner. Style: Dark, sharp corners, neon accent line."
+    }
+  },
+  "visual_enhancers": {
+    "textures": [
+      "Scanlines: Overlay a pointer-events-none div with the scanline gradient on the entire screen (opacity 0.3).",
+      "Noise: Subtle noise texture on the background #050505."
+    ],
+    "motion": {
+      "type": "Micro-interactions & Data Flow",
+      "libraries": ["framer-motion", "react-fast-marquee"],
+      "effects": [
+        "Typewriter effect for RCA summaries.",
+        "Blinking cursor on input fields.",
+        "Smooth fade-in for log lines.",
+        "Marquee for 'System Status' in the footer."
+      ]
+    },
+    "3d_strategy": {
+      "library": "tsparticles",
+      "usage": "Subtle 'Digital Dust' or 'Matrix Rain' effect in the background of the Landing/Upload page. Green or White particles, very slow speed, low opacity."
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.unsplash.com/photo-1762279388956-1c098163a2a8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGRpZ2l0YWwlMjBkYXRhJTIwc3RyZWFtJTIwZGFya3xlbnwwfHx8fDE3NzAyMTY1MDR8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract neon lines forming a digital landscape. Use with low opacity (20%) as background for the File Upload area."
+      },
+      {
+        "category": "texture_overlay",
+        "url": "https://images.unsplash.com/photo-1680992046617-e2e35451bcdb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHwxfHxzZXJ2ZXIlMjByb29tJTIwZGFyayUyMGFlc3RoZXRpY3xlbnwwfHx8fDE3NzAyMTY1MDZ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Green light in server room. Use as a subtle background for the 'System Status' or 'RCA Summary' card."
+      }
+    ],
+    "icons": "Lucide React (Default). Use 'Terminal', 'Cpu', 'Activity', 'AlertTriangle', 'Search', 'FileText' icons."
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'tsparticles', 'react-fast-marquee', 'framer-motion', 'clsx', 'tailwind-merge'.",
+    "2. FONTS: Import 'Chivo' and 'JetBrains Mono' from Google Fonts in index.css.",
+    "3. THEME: Force DARK MODE. Do not implement a light mode toggle. This is a developer tool.",
+    "4. LAYOUT: Build the 'Dashboard' using a CSS Grid. The 'Log Viewer' should be the central, largest element.",
+    "5. VISUALS: Implement the 'Scanline' overlay immediately in App.js/App.css.",
+    "6. COMPONENTS: Customize Shadcn components to remove rounded corners. Make them sharp.",
+    "7. RCA ENGINE: When displaying the RCA Summary, use a 'Typewriter' animation effect to make it look like the system is generating the report live."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts. Use grids.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for modals/overlays.",
+    "You MUST NOT apply universal transition (transition: all).",
+    "You MUST NOT center align the app container.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures/noise overlays are mandatory.",
+    "Use 'sonner' for toasts."
+  ]
+}
